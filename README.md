@@ -1,4 +1,4 @@
-<h1><img src="./Swiggy_Project_logos/swiggy-logo.png" alt="Swiggy logo" width="36" valign="middle"> Swiggy Food Delivery &amp; Operations Analytics</h1>
+# Swiggy Food Delivery & Operations Analytics
 
 **End-to-End Data Analytics Project | Python (EDA) · MySQL · Excel · Power BI**
 
@@ -99,5 +99,5 @@ The project covers the full data analytics workflow. Python cleans the menu data
 ## 👩‍💻 Author
 
 **Vallepu Kalpana**  
-Computer Science graduate, RGUKT Basar  
+B.Tech - Computer Science graduate, RGUKT Basar  
 Python | SQL | Microsoft Excel | Power BI | Data Analytics
