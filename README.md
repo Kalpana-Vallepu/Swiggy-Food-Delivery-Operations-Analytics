@@ -2,7 +2,7 @@
 
 ## 📌 Project Overview
 
-This end-to-end analytics project explores Swiggy menu listings, restaurant coverage, food categories, and listed prices. It also uses **30,000 simulated orders from 2015 to 2025** to demonstrate how to analyse order trends, delivered sales, cancellations, and delivery times.
+This complete end-to-end data analytics portfolio project explores Swiggy menu listings, restaurant coverage, food categories, and listed prices. It also uses **30,000 simulated orders from 2015 to 2025** to demonstrate how to analyse order trends, delivered sales, cancellations, and delivery times.
 
 The project combines Python, MySQL, Excel, and Power BI to turn the data into an Excel dashboard and six interactive Power BI report pages. **All order, sales, and delivery results come from simulated data.**
 
@@ -26,8 +26,11 @@ The project combines Python, MySQL, Excel, and Power BI to turn the data into an
 ## 📂 Repository Structure
 
 ```text
-Swiggy-Food-Delivery-Operations-Analytics/
-├── Dashboards_and_Data_Model/
+.
+├── Swiggy Datasets/
+│   ├── swiggy_menu_cleaned.csv
+│   └── swiggy_synthetic_orders.csv
+├── Swiggy_Dashboards_Datamodel/
 │   ├── 01-executive-overview.png
 │   ├── 02-city-restaurant-analysis.png
 │   ├── 03-menu-category-pricing.png
@@ -36,6 +39,12 @@ Swiggy-Food-Delivery-Operations-Analytics/
 │   ├── 06-insights-recommendations.png
 │   ├── Excel_Dashboard.png
 │   └── Swiggy_Data_Model.png
+├── Swiggy_Project_Files/
+│   ├── 01_Swiggy_Python_EDA.ipynb
+│   ├── 02_Swiggy_Mysql.sql
+│   ├── 03_Swiggy_Excel.xlsx
+│   └── 04_Swiggy_PowerBI.pbix
+├── Swiggy_Project_logos/
 └── README.md
 ```
 
@@ -83,7 +92,7 @@ The Power BI model uses **City** and **Category** lookup tables to filter both d
 
 ## 🚀 Project Outcome
 
-The project turns raw menu records and a simulated order dataset into **one Excel dashboard and six Power BI report pages**. It demonstrates the full analytics workflow from data cleaning and SQL analysis to data modeling, KPI calculations, and business reporting.
+The project covers the full data analytics workflow. Python cleans the menu data and supports exploratory analysis. MySQL is used to query and validate results. One Excel dashboard and six interactive Power BI report pages present KPIs, business insights, and recommendations.
 
 ## 👩‍💻 Author
 
