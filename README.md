@@ -1,5 +1,7 @@
 # Swiggy Food Delivery & Operations Analytics
 
+**End-to-End Data Analytics Project | Python · MySQL · Excel · Power BI**
+
 ## 📌 Project Overview
 
 This complete end-to-end data analytics portfolio project explores Swiggy menu listings, restaurant coverage, food categories, and listed prices. It also uses **30,000 simulated orders from 2015 to 2025** to demonstrate how to analyse order trends, delivered sales, cancellations, and delivery times.
