@@ -1,4 +1,4 @@
-# Swiggy Food Delivery & Operations Analytics
+<h1><img src="./Swiggy_Project_logos/Swiggy_README_Logo.png" alt="Swiggy logo" width="36" valign="middle"> Swiggy Food Delivery &amp; Operations Analytics</h1>
 
 **End-to-End Data Analytics Project | Python (EDA) · MySQL · Excel · Power BI**
 
