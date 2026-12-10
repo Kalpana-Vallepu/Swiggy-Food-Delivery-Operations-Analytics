@@ -1,6 +1,6 @@
 # Swiggy Food Delivery & Operations Analytics
 
-**End-to-End Data Analytics Project | Python · MySQL · Excel · Power BI**
+**End-to-End Data Analytics Project | Python (EDA) · MySQL · Excel · Power BI**
 
 ## 📌 Project Overview
 
