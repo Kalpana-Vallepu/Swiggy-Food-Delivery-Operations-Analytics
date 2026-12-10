@@ -54,7 +54,7 @@ The original menu file has **1,97,430 rows**, **28 cities**, and **993 distinct 
 
 ## Data Model and Relationships
 
-![Power BI model showing Dim_City and Dim_Category linked to both data tables](Dashboards_and_Data_Model/Swiggy_Data_Model.png)
+![Power BI model showing Dim_City and Dim_Category linked to both data tables](Swiggy_Dashboards_Datamodel/Swiggy_Data_Model.png)
 
 | Dimension | Many-side tables | Relationship |
 | --- | --- | --- |
@@ -121,7 +121,7 @@ City and restaurant leaders rank by menu listing count. Peak Order Year ranks by
 
 ## Excel Dashboard
 
-![Excel dashboard showing KPI totals, yearly simulated trends, and top menu cities and categories](Dashboards_and_Data_Model/Excel_Dashboard.png)
+![Excel dashboard showing KPI totals, yearly simulated trends, and top menu cities and categories](Swiggy_Dashboards_Datamodel/Excel_Dashboard.png)
 
 The Excel dashboard uses pivot summaries to show yearly simulated orders and delivered sales, along with the top five cities and categories by menu listings. Its three headline totals match the Power BI Executive Overview.
 
@@ -129,7 +129,7 @@ The Excel dashboard uses pivot summaries to show yearly simulated orders and del
 
 ### 1. Executive Overview
 
-![Executive Overview](Dashboards_and_Data_Model/01-executive-overview.png)
+![Executive Overview](Swiggy_Dashboards_Datamodel/01-executive-overview.png)
 
 | Business question | Answer | Visual |
 | --- | --- | --- |
@@ -141,7 +141,7 @@ The Excel dashboard uses pivot summaries to show yearly simulated orders and del
 
 ### 2. City & Restaurant Analysis
 
-![City and Restaurant Analysis](Dashboards_and_Data_Model/02-city-restaurant-analysis.png)
+![City and Restaurant Analysis](Swiggy_Dashboards_Datamodel/02-city-restaurant-analysis.png)
 
 | Business question | Answer | Visual |
 | --- | --- | --- |
@@ -152,7 +152,7 @@ The Excel dashboard uses pivot summaries to show yearly simulated orders and del
 
 ### 3. Menu Category & Pricing Analysis
 
-![Menu Category and Pricing Analysis](Dashboards_and_Data_Model/03-menu-category-pricing.png)
+![Menu Category and Pricing Analysis](Swiggy_Dashboards_Datamodel/03-menu-category-pricing.png)
 
 | Business question | Answer | Visual |
 | --- | --- | --- |
@@ -163,7 +163,7 @@ The Excel dashboard uses pivot summaries to show yearly simulated orders and del
 
 ### 4. Simulated Orders & Delivered Sales Trends
 
-![Simulated Orders and Delivered Sales Trends](Dashboards_and_Data_Model/04-simulated-orders-sales.png)
+![Simulated Orders and Delivered Sales Trends](Swiggy_Dashboards_Datamodel/04-simulated-orders-sales.png)
 
 | Business question | Answer | Visual |
 | --- | --- | --- |
@@ -173,7 +173,7 @@ The Excel dashboard uses pivot summaries to show yearly simulated orders and del
 
 ### 5. Simulated Delivery & Cancellation Analysis
 
-![Simulated Delivery and Cancellation Analysis](Dashboards_and_Data_Model/05-simulated-delivery.png)
+![Simulated Delivery and Cancellation Analysis](Swiggy_Dashboards_Datamodel/05-simulated-delivery.png)
 
 | Business question | Answer | Visual |
 | --- | --- | --- |
@@ -183,7 +183,7 @@ The Excel dashboard uses pivot summaries to show yearly simulated orders and del
 
 ### 6. Business Insights & Recommendations
 
-![Business Insights and Recommendations](Dashboards_and_Data_Model/06-insights-recommendations.png)
+![Business Insights and Recommendations](Swiggy_Dashboards_Datamodel/06-insights-recommendations.png)
 
 | Business question | Answer | Visual |
 | --- | --- | --- |
